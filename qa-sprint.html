@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- QA Sprint offer page. Product-launch review copy, 29 Nov 2026 (Product Designer). NOT PUBLISHED until Peter approves.
+       Words: /workspace/ventures/studio/14-qa-sprint-offer.md draft v1 (Venture, 15 Nov 2026), word for word where shown.
+       Price: $1,500 Standard / $1,200 Lite from the same file's price table. Peter allowed a public QA Sprint price on 29 Nov 2026;
+       Venture still marks the figure "not yet confirmed by Peter" and the 27 Nov kill-or-re-run choice as pending (14, 16 §F).
+       Experience line: "8+ years" per Peter's preference; company name per cv-review/_notes_cv.md item 24 (confirmed by Peter 11 Oct 2026). -->
+  <link rel="canonical" href="https://elpharz.github.io/qa-sprint.html">
+  <title>QA Sprint: 2-week fixed-price test automation · Peter Mugisha</title>
+  <meta name="description" content="A 2-week fixed-price QA Sprint: test strategy, Playwright + TypeScript tests on your 3 key user journeys, API checks, CI hookup, a bug report and handover. $1,500 (Lite, 2 journeys: $1,200).">
+  <meta name="author" content="Peter Mugisha">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://elpharz.github.io/qa-sprint.html">
+  <meta property="og:title" content="QA Sprint · Peter Mugisha">
+  <meta property="og:description" content="In two weeks, your most important journeys are tested automatically on every change, and you know where the risk is. Fixed scope, $1,500.">
+  <meta property="og:site_name" content="Peter Mugisha">
+  <meta property="og:image" content="https://elpharz.github.io/assets/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Peter Mugisha, QA Lead / SDET, test automation. Kampala, Uganda, open to Nairobi and remote.">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://elpharz.github.io/assets/og-image.png">
+  <meta name="twitter:image:alt" content="Peter Mugisha, QA Lead / SDET, test automation. Kampala, Uganda, open to Nairobi and remote.">
+  <!-- Favicon: assets/monogram.svg as a real file (search engines can't crawl a data: URI favicon) -->
+  <link rel="icon" type="image/svg+xml" href="assets/monogram.svg">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/case.css">
+  <link rel="stylesheet" href="assets/evals.css">
+  <!-- Structured data (JSON-LD): only facts from the visible page copy -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://elpharz.github.io/qa-sprint.html#service",
+    "url": "https://elpharz.github.io/qa-sprint.html",
+    "name": "QA Sprint",
+    "serviceType": "Software test automation",
+    "description": "A 2-week fixed-price QA Sprint: test strategy, Playwright + TypeScript tests on 3 key user journeys, API checks, CI hookup, a bug report and handover.",
+    "areaServed": "Worldwide",
+    "provider": {
+      "@type": "Person",
+      "@id": "https://elpharz.github.io/#person",
+      "name": "Peter Mugisha",
+      "url": "https://elpharz.github.io/"
+    },
+    "offers": [
+      { "@type": "Offer", "name": "QA Sprint (3 journeys)", "price": "1500", "priceCurrency": "USD" },
+      { "@type": "Offer", "name": "QA Sprint Lite (2 journeys)", "price": "1200", "priceCurrency": "USD" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="Peter Mugisha, portfolio home">
+        <img src="assets/monogram.svg" width="28" height="28" alt="">
+        <span>Peter Mugisha</span>
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <ul>
+          <li><a href="./#services">Back to services</a></li>
+          <li><a href="#price">Price</a></li>
+          <li><a href="./#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="case">
+      <div class="hero wrap hero--case">
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>QA Sprint · fixed scope, 2 weeks</p>
+        <h1>QA Sprint</h1>
+        <p class="headline">In two weeks, your most important journeys are tested automatically on every change, and you know where the risk is.</p>
+        <ul class="stats">
+          <li><span class="stat-n">2 weeks</span><span class="stat-l">fixed scope</span></li>
+          <li><span class="stat-n">3 journeys</span><span class="stat-l">Lite: 2 journeys</span></li>
+          <li><span class="stat-n">$1,500</span><span class="stat-l">Lite: $1,200</span></li>
+          <li><span class="stat-n">50 / 50</span><span class="stat-l">upfront / on delivery</span></li>
+        </ul>
+        <p class="legend"><strong>Who it's for.</strong> A product team that has advertised a QA or test role and wants coverage now, before or while it hires.</p>
+      </div>
+
+      <section aria-labelledby="get-title">
+        <div class="wrap prose">
+          <h2 id="get-title">What you get (fixed scope)</h2>
+          <ol class="invariants">
+            <li><h3>Test strategy (short)</h3><p>Risk-ranked map of your product's journeys, what to automate first, what stays manual, and the quality gates for your pipeline.</p></li>
+            <li><h3>Playwright + TypeScript smoke/regression suite</h3><p>For 3 key user journeys (Lite: 2), chosen with you on day 1 (for example sign-up, payment, booking), in your repo, with traces, screenshots and an HTML report per run.</p></li>
+            <li><h3>API checks</h3><p>On the endpoints those journeys depend on (status, schema and key business rules), in the same suite.</p></li>
+            <li><h3>CI hookup</h3><p>The suite runs on every pull request and blocks the merge on failure, using your existing CI (GitHub Actions, GitLab CI or similar).</p></li>
+            <li><h3>Bug report</h3><p>Every defect found while building, with steps to reproduce, expected vs actual, severity and evidence.</p></li>
+            <li><h3>Handover</h3><p>A walkthrough session, a README, and how to add the next test.</p></li>
+          </ol>
+          <p><strong>Not included:</strong> more journeys than the tier, load, performance or security testing, mobile-native apps, fixing the bugs found, test data or environment set-up beyond test accounts, ongoing maintenance, on-call or weekend work.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="weeks-title">
+        <div class="wrap prose">
+          <h2 id="weeks-title">Deliverables per week</h2>
+          <div class="table-wrap" tabindex="0" role="group" aria-label="Deliverables per week, scrollable">
+            <table>
+              <caption>Two weeks, ten working days</caption>
+              <thead>
+                <tr><th scope="col">Week</th><th scope="col">Days</th><th scope="col">Delivered</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1</td><td>Day 1</td><td>Kick-off: journeys picked, staging access and test accounts confirmed</td></tr>
+                <tr><td>1</td><td>By day 3</td><td>Test strategy and risk map (written, reviewed with your contact)</td></tr>
+                <tr><td>1</td><td>By day 5</td><td>First journey automated and running in CI on pull requests; first bug-report entries</td></tr>
+                <tr><td>2</td><td>By day 8</td><td>Remaining journeys automated; API checks added</td></tr>
+                <tr><td>2</td><td>By day 9</td><td>CI gate enforced (merge blocked on failure); green 3 runs in a row with no retries</td></tr>
+                <tr><td>2</td><td>Day 10</td><td>Final bug report, README, handover session, sign-off against the checklist</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="need-title">
+        <div class="wrap prose">
+          <h2 id="need-title">What I need from you</h2>
+          <p>Staging URL and test accounts (never production logins); repo access or a branch; permission to add one CI job and its secrets; one person who can say what "working" means, available for 30 minutes on days 1, 5 and 10.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="accept-title">
+        <div class="wrap prose">
+          <h2 id="accept-title">Acceptance criteria (sign-off checklist)</h2>
+          <ul class="tight">
+            <li>Strategy and risk map delivered and reviewed.</li>
+            <li>Agreed journeys and API checks covered, reviewed by your named contact.</li>
+            <li>Suite runs in your CI on pull requests and is green 3 runs in a row with no retries.</li>
+            <li>A deliberate breaking change fails the build, with a trace showing where.</li>
+            <li>Bug report delivered; no secrets in the repo; handover held; README in your repo.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-labelledby="data-title">
+        <div class="wrap prose">
+          <h2 id="data-title">How I handle your data</h2>
+          <p>Your repo, staging only, synthetic data, secrets in your CI store and rotated at handover, confidentiality clause, no case study without your written OK.</p>
+        </div>
+      </section>
+
+      <section aria-labelledby="who-title">
+        <div class="wrap prose">
+          <h2 id="who-title">Who does the work</h2>
+          <p>Peter Mugisha, a Kampala-based quality engineer with 8+ years in quality work (including product-owner and QA work as co-founder of Quartz &amp; Binary Synergy), with 5+ years in dedicated QA roles. AI-assisted under my review; I sign off every deliverable.</p>
+          <p><a href="./#experience">See my experience</a></p>
+        </div>
+      </section>
+
+      <section id="price" class="closing" aria-labelledby="price-title">
+        <div class="wrap prose">
+          <h2 id="price-title">Price</h2>
+          <p class="callout"><strong>$1,500</strong> for 3 journeys. <strong>Lite: $1,200</strong> for 2 journeys. 50% upfront, 50% on delivery. Prices in US dollars.</p>
+          <p>Tell me about your product and the journeys that matter most, and I'll reply to scope the sprint.</p>
+          <p><a class="btn btn-primary" href="./#contact">Ask about a QA Sprint</a></p>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><a href="./">Back to the portfolio</a> · © 2026 Peter Mugisha. Plain HTML and CSS. Cookie-free visit counts via Cloudflare Web Analytics.</p>
+    </div>
+  </footer>
+<!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f91afb2359854ead9607797a774e4904"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
