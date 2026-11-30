@@ -372,6 +372,19 @@ section[id], div[id] { scroll-margin-top: 5.5rem; }
   .site-header .wrap { max-width: 80rem; }
   .brand-badge { display: inline-block; }
 }
+/* Home header (8 nav items incl. Services): too wide for one row until 90rem, so 75–89.99rem keeps the two-row layout.
+   In one row the role badge needs the 90rem header, so it waits for 100rem. Case pages are unaffected. */
+@media (min-width: 75rem) and (max-width: 89.99rem) {
+  .site-header--home .wrap { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "brand actions" "nav nav"; }
+  .site-header--home .site-nav { justify-self: start; }
+  .site-header--home .brand-badge { display: inline-block; }
+}
+@media (min-width: 90rem) and (max-width: 99.99rem) {
+  .site-header--home .brand-badge { display: none; }
+}
+@media (min-width: 100rem) {
+  .site-header--home .wrap { max-width: 90rem; }
+}
 .icon-btn { display: inline-grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: var(--radius-sm); border: 1px solid transparent; background: transparent; color: var(--muted); cursor: pointer; padding: 0; }
 .icon-btn:hover { color: var(--teal-text); background: var(--surface-2); }
 .icon-btn[hidden] { display: none; }

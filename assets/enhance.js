@@ -1,4 +1,4 @@
-/* Progressive enhancement only: share and copy buttons. Without JS both stay hidden and the page works as before. */
+/* Progressive enhancement only: share and copy buttons, and the enquiry-form offer preselect. Without JS the buttons stay hidden and the form works as before. */
 (function () {
   'use strict';
   function copyText(text) {
@@ -39,4 +39,35 @@
       copyText(btn.getAttribute('data-copy')).then(function () { say(status, 'Copied'); }, function () { say(status, 'Copy failed'); });
     });
   });
+
+  /* Enquiry form: offer pages link to ./?enquiry=qa-sprint#contact or ./?enquiry=ai-eval-gate#contact.
+     That pre-selects the Services option, adds a hidden "offer" field and names the offer in the email subject (FormSubmit _subject).
+     Without JS the form posts as before with the subject "Portfolio enquiry". */
+  var form = document.querySelector('form.enquiry');
+  var role = form && form.querySelector('#f-role');
+  var subject = form && form.querySelector('input[name="_subject"]');
+  if (form && role && subject) {
+    var SERVICES = 'Services enquiry (QA Sprint / AI Eval Gate)';
+    var OFFERS = { 'qa-sprint': 'QA Sprint', 'ai-eval-gate': 'AI Eval Gate' };
+    var baseSubject = subject.value;
+    var offer = '';
+    try { offer = OFFERS[new URLSearchParams(location.search).get('enquiry')] || ''; } catch (e) { offer = ''; }
+    var offerField = null;
+    if (offer) {
+      offerField = document.createElement('input');
+      offerField.type = 'hidden'; offerField.name = 'offer'; offerField.value = offer;
+      form.appendChild(offerField);
+      role.value = SERVICES;
+    }
+    var sync = function () {
+      if (role.value === SERVICES) {
+        subject.value = 'Services enquiry: ' + (offerField ? offer : 'QA Sprint / AI Eval Gate');
+      } else {
+        subject.value = baseSubject;
+      }
+      if (offerField) offerField.disabled = role.value !== SERVICES;
+    };
+    role.addEventListener('change', sync);
+    sync();
+  }
 })();
