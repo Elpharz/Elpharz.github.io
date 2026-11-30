@@ -426,6 +426,10 @@ section[id], div[id] { scroll-margin-top: 5.5rem; }
 .field input::placeholder { color: var(--subtle); opacity: 1; }
 .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--focus); outline-offset: 1px; border-color: var(--teal); }
 .form-actions { margin: 1.25rem 0 0; }
+/* Discovery-call link (30 Nov 2026): secondary .btn beside the main action; one-line alternative under the form. */
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+.cta-row--call { margin: 1.75rem 0 0; color: var(--muted); }
+.form-alt { margin: 1.25rem 0 0; color: var(--muted); font-size: 0.9375rem; }
 .hp { position: absolute !important; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 
 /* Footer links */
